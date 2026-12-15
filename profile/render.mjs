@@ -341,7 +341,7 @@ function sampleData() {
   }
   return {
     sample: true,
-    totals: { commits: 842, pullRequests: 37, issues: 12, stars: 48, repos: 24, followers: 7 },
+    totals: { contributions: 1960, commits: 842, pullRequests: 37, issues: 12, stars: 48, repos: 24, followers: 7 },
     languages: { TypeScript: 52, JavaScript: 16, CSS: 9, HTML: 7, Python: 6, Dart: 4 },
     year: { total, weeks },
     days: weeks.flat(),
@@ -526,13 +526,13 @@ add({
   usesData: true,
   alt: (() => {
     const s = data.totals;
-    return `GitHub stats${SAMPLE ? ' (sample data)' : ''}: ${num(s.commits)} commits, ${num(s.pullRequests)} pull requests, ${num(s.issues)} issues, ${num(s.stars)} stars, ${num(s.repos)} public repos`;
+    return `GitHub stats${SAMPLE ? ' (sample data)' : ''}: ${num(s.contributions ?? s.commits)} contributions, ${num(s.pullRequests)} pull requests, ${num(s.issues)} issues, ${num(s.stars)} stars, ${num(s.repos)} public repos`;
   })(),
   draw(k) {
     let out = chrome(k, '~/stats');
     const s = data.totals;
     const items = [
-      ['commits', s.commits],
+      s.contributions != null ? ['contributions', s.contributions] : ['commits', s.commits],
       ['PRs', s.pullRequests],
       ['issues', s.issues],
       ['stars', s.stars],

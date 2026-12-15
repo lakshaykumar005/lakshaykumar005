@@ -115,6 +115,7 @@ const out = {
   name: profile.name,
   createdAt: profile.createdAt,
   totals: {
+    contributions: [...days.values()].reduce((s, c) => s + c, 0), // all time, private ones included as counts
     commits,
     pullRequests: profile.pullRequests.totalCount,
     issues: profile.issues.totalCount,
