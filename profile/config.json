@@ -1,0 +1,112 @@
+{
+  "username": "lakshaykumar005",
+  "name": "LAKSHAY",
+  "role": "Full stack developer building plant OS dashboards and cinematic web",
+  "location": "Chennai, India",
+
+  "photo": {
+    "file": "avatar.png"
+  },
+
+  "about": [
+    { "message": "feat: building Lumora, an AI studio for image, video and audio", "date": "today" },
+    { "message": "feat: Ytides (Context OS), shared memory for AI coding tools", "date": "this week" },
+    { "message": "ship: plant OS dashboards for Aapaavani's treatment plants", "date": "last month" },
+    { "message": "init: first commit, CS student at SVCE", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Git", "icon": "git" }
+  ],
+
+  "projects": [
+      {
+          "name": "Ytides",
+          "url": "https://ytides.com",
+          "description": "Memory for AI coding tools: one shared project memory for Claude Code, Cursor and more, across a CLI, editor extension, browser add-on and synced backend.",
+          "language": "TypeScript",
+          "tags": [
+              "cli",
+              "next.js",
+              "ai tools"
+          ]
+      },
+      {
+          "name": "Lumora",
+          "url": "https://github.com/lakshaykumar005",
+          "description": "AI creative studio for image, video and audio: generation jobs that survive restarts, a credit ledger that always balances, and guided studios.",
+          "language": "TypeScript",
+          "tags": [
+              "next.js 16",
+              "hono",
+              "postgres"
+          ],
+          "status": "yet to be published"
+      },
+      {
+          "name": "AUSTEN Intelligence",
+          "url": "https://austen-intelligence.vercel.app",
+          "description": "AI control platform for SBR wastewater treatment plants: a Python ML stack and inference API with a Next.js control plane for operators.",
+          "language": "TypeScript",
+          "tags": [
+              "python ml",
+              "next.js",
+              "supabase"
+          ]
+      },
+      {
+          "name": "VeluraHQ",
+          "url": "https://velurahq.com",
+          "description": "Automation platform for SEO and content teams: AI workflows that research, draft, refresh and publish, with approval gates and AI search visibility tracking.",
+          "language": "TypeScript",
+          "tags": [
+              "ai agents",
+              "seo",
+              "mcp"
+          ]
+      }
+  ],
+
+  "hideLanguages": ["C", "C++", "CMake"],
+
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/lakshai._/" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/lakshaykumar005" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/lakshai-kumar-1b5a53303" },
+    { "label": "Email", "icon": "email", "url": "mailto:lakshaykumarbabu@gmail.com" }
+  ],
+
+  "theme": {
+    "light": {
+      "card": "#F2F8F1",
+      "border": "#CFE3CF",
+      "text": "#0B1E0F",
+      "muted": "#587A5E",
+      "squares": ["#DEECDD", "#B3E3BD", "#6BCB86", "#17A344", "#0B6128"],
+      "highlight": "#063D18"
+    },
+    "dark": {
+      "card": "#09140B",
+      "border": "#1A2E1E",
+      "text": "#F0F8F1",
+      "muted": "#8BA990",
+      "squares": ["#0F2413", "#0D5A24", "#12923B", "#1FCB58", "#6BFF97"],
+      "highlight": "#C8FFD8"
+    }
+  }
+}
