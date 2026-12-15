@@ -2,37 +2,37 @@
 
 
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="LAKSHAY: Full stack developer building plant OS dashboards and cinematic web, Chennai, India"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg?v=ca6747d"><img src="profile/cards/header-light.svg?v=3f3f01d" width="100%" alt="LAKSHAY: Full stack developer building plant OS dashboards and cinematic web, Chennai, India"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me as a git log: feat: building Lumora, an AI studio for image, video and audio (today); feat: Ytides (Context OS), shared memory for AI coding tools (this week); ship: plant OS dashboards for Aapaavani&#39;s treatment plants (last month); init: first commit, CS student at SVCE (2024)"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg?v=9d400ca"><img src="profile/cards/about-light.svg?v=d20d417" width="100%" alt="About me as a git log: feat: building Lumora, an AI studio for image, video and audio (today); feat: Ytides (Context OS), shared memory for AI coding tools (this week); ship: plant OS dashboards for Aapaavani&#39;s treatment plants (last month); init: first commit, CS student at SVCE (2024)"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, React, Next.js, Node.js, Express, Tailwind, PostgreSQL, Prisma, Supabase, Python, TensorFlow, Flutter, Docker, Vercel, Git"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg?v=2a545ff"><img src="profile/cards/stack-light.svg?v=ad4c475" width="100%" alt="Tech stack: TypeScript, JavaScript, React, Next.js, Node.js, Express, Tailwind, PostgreSQL, Prisma, Supabase, Python, TensorFlow, Flutter, Docker, Vercel, Git"></picture></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 3,105 contributions, 0 pull requests, 0 issues, 0 stars, 24 public repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by bytes across public repos: TypeScript 53%, HTML 19%, Dart 7%, CSS 7%, JavaScript 7%, Other 7%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=b0d676d"><img src="profile/cards/stats-light.svg?v=ac3945f" width="49%" alt="GitHub stats: 3,105 contributions, 64 pull requests, 0 issues, 0 stars, 24 public repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=0c60867"><img src="profile/cards/languages-light.svg?v=bdd615c" width="49%" alt="Languages by bytes across public repos: TypeScript 53%, HTML 19%, Dart 7%, CSS 7%, JavaScript 7%, Other 7%"></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions in the past year: 2,750 total, current streak 2 days, longest streak 20 days (Jun 15 – Jul 4, 2026)"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=f67fe6f"><img src="profile/cards/streak-light.svg?v=337c254" width="100%" alt="Contributions in the past year: 2,750 total, current streak 2 days, longest streak 20 days (Jun 15 – Jul 4, 2026)"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects: Ytides, Lumora, AUSTEN Intelligence, VeluraHQ"></picture></p>
-
-<p align="center">
-  <a href="https://ytides.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Ytides: Memory for AI coding tools: one shared project memory for Claude Code, Cursor and more, across a CLI, editor extension, browser add-on and synced backend. (TypeScript; cli, next.js, ai tools)"></picture></a>
-  <a href="https://github.com/lakshaykumar005"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Lumora (yet to be published): AI creative studio for image, video and audio: generation jobs that survive restarts, a credit ledger that always balances, and guided studios. (TypeScript; next.js 16, hono, postgres)"></picture></a>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg?v=60167c1"><img src="profile/cards/projects-light.svg?v=2ebd39f" width="100%" alt="Projects: Ytides, Lumora, AUSTEN Intelligence, VeluraHQ"></picture></p>
 
 <p align="center">
-  <a href="https://austen-intelligence.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="AUSTEN Intelligence: AI control platform for SBR wastewater treatment plants: a Python ML stack and inference API with a Next.js control plane for operators. (TypeScript; python ml, next.js, supabase)"></picture></a>
-  <a href="https://velurahq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="VeluraHQ: Automation platform for SEO and content teams: AI workflows that research, draft, refresh and publish, with approval gates and AI search visibility tracking. (TypeScript; ai agents, seo, mcp)"></picture></a>
+  <a href="https://ytides.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg?v=c703d9b"><img src="profile/cards/project-1-light.svg?v=59f19d0" width="49%" alt="Ytides: Memory for AI coding tools: one shared project memory for Claude Code, Cursor and more, across a CLI, editor extension, browser add-on and synced backend. (TypeScript; cli, next.js, ai tools)"></picture></a>
+  <a href="https://github.com/lakshaykumar005"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg?v=5faa4ee"><img src="profile/cards/project-2-light.svg?v=6ce4900" width="49%" alt="Lumora (yet to be published): AI creative studio for image, video and audio: generation jobs that survive restarts, a credit ledger that always balances, and guided studios. (TypeScript; next.js 16, hono, postgres)"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/lakshai._/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram"></picture></a>
-  <a href="https://github.com/lakshaykumar005"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
-  <a href="https://www.linkedin.com/in/lakshai-kumar-1b5a53303"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
-  <a href="mailto:lakshaykumarbabu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+  <a href="https://austen-intelligence.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg?v=fc15c58"><img src="profile/cards/project-3-light.svg?v=c0f5582" width="49%" alt="AUSTEN Intelligence: AI control platform for SBR wastewater treatment plants: a Python ML stack and inference API with a Next.js control plane for operators. (TypeScript; python ml, next.js, supabase)"></picture></a>
+  <a href="https://velurahq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg?v=d3cd4a8"><img src="profile/cards/project-4-light.svg?v=7b506b6" width="49%" alt="VeluraHQ: Automation platform for SEO and content teams: AI workflows that research, draft, refresh and publish, with approval gates and AI search visibility tracking. (TypeScript; ai agents, seo, mcp)"></picture></a>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture></p>
+<p align="center">
+  <a href="https://www.instagram.com/lakshai._/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg?v=8835ca0"><img src="profile/cards/link-instagram-light.svg?v=be174d4" width="23%" alt="Instagram"></picture></a>
+  <a href="https://github.com/lakshaykumar005"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg?v=1ee2540"><img src="profile/cards/link-github-light.svg?v=88fcd31" width="23%" alt="GitHub"></picture></a>
+  <a href="https://www.linkedin.com/in/lakshai-kumar-1b5a53303"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg?v=9ba6328"><img src="profile/cards/link-linkedin-light.svg?v=d324e6e" width="23%" alt="LinkedIn"></picture></a>
+  <a href="mailto:lakshaykumarbabu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg?v=be55a24"><img src="profile/cards/link-email-light.svg?v=977d0c9" width="23%" alt="Email"></picture></a>
+</p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg?v=8c6a5e6"><img src="profile/cards/footer-light.svg?v=f4e9316" width="100%" alt="git push origin main. Everything up-to-date."></picture></p>
 

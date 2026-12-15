@@ -13,7 +13,7 @@ async function page() {
   const readme = (await readFile(join(ROOT, 'README.md'), 'utf8')).replace(/<!--[\s\S]*?-->/g, '');
   // Each column forces one mode: drop <source> and point <img> at that mode's card.
   const forMode = (mode) =>
-    readme.replace(/<source[^>]*>/g, '').replace(/-light\.svg/g, `-${mode}.svg`).replace(/src="profile/g, `src="/profile`);
+    readme.replace(/<source[^>]*>/g, '').replace(/-light\.svg\?v=\w+/g, `-${mode}.svg`).replace(/src="profile/g, `src="/profile`);
   const col = (mode, bg, fg, border) => `
     <section style="background:${bg};color:${fg}">
       <h2>${mode}</h2>

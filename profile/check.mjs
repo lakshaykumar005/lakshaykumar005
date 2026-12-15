@@ -33,7 +33,7 @@ for (const f of files) {
 
 const readme = await readFile(join(ROOT, 'README.md'), 'utf8');
 for (const m of readme.matchAll(/(?:src|srcset)="([^"]+)"/g))
-  if (!existsSync(join(ROOT, m[1]))) problems.push(`README.md: missing ${m[1]}`);
+  if (!existsSync(join(ROOT, m[1].split('?')[0]))) problems.push(`README.md: missing ${m[1]}`);
 for (const m of readme.matchAll(/<img [^>]*>/g)) if (!/alt="[^"]+"/.test(m[0])) problems.push(`README.md: <img> without alt`);
 
 if (problems.length) {

@@ -801,10 +801,12 @@ async function renderCard(card, mode) {
 await mkdir(CARDS, { recursive: true });
 for (const f of await readdir(CARDS)) if (f.endsWith('.svg')) await rm(join(CARDS, f));
 let bytes = 0;
+const versions = new Map(); // short content hash per card file, used to bust image caches
 for (const card of cards) {
   for (const mode of ['light', 'dark']) {
     const svg = await renderCard(card, mode);
     bytes += svg.length;
+    versions.set(`${card.file}-${mode}`, shortHash(svg));
     await writeFile(join(CARDS, `${card.file}-${mode}.svg`), svg);
   }
 }
@@ -812,7 +814,8 @@ for (const card of cards) {
 // ---------------------------------------------------------------- README
 
 function picture(card, width) {
-  const src = (m) => `profile/cards/${card.file}-${m}.svg`;
+  // ?v= changes whenever the card changes, so GitHub and browsers never show a stale copy
+  const src = (m) => `profile/cards/${card.file}-${m}.svg?v=${versions.get(`${card.file}-${m}`)}`;
   const pic =
     `<picture><source media="(prefers-color-scheme: dark)" srcset="${src('dark')}">` +
     `<img src="${src('light')}" width="${width}" alt="${esc(card.alt)}"></picture>`;
