@@ -13,7 +13,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=0c60867"><img src="profile/cards/languages-light.svg?v=bdd615c" width="49%" alt="Languages by bytes across public repos: TypeScript 53%, HTML 19%, Dart 7%, CSS 7%, JavaScript 7%, Other 7%"></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=28176fc"><img src="profile/cards/streak-light.svg?v=ae5602a" width="100%" alt="Contributions in the past year: 2,786 total, current streak 2 days, longest streak 20 days (Jun 15 – Jul 4, 2026)"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=1ae113f"><img src="profile/cards/streak-light.svg?v=333a890" width="100%" alt="Contributions in the past year: 2,786 total, current streak 0 days, longest streak 20 days (Jun 15 – Jul 4, 2026)"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg?v=60167c1"><img src="profile/cards/projects-light.svg?v=2ebd39f" width="100%" alt="Projects: Ytides, Lumora, AUSTEN Intelligence, VeluraHQ"></picture></p>
 
