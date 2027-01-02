@@ -9,11 +9,11 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg?v=2a545ff"><img src="profile/cards/stack-light.svg?v=ad4c475" width="100%" alt="Tech stack: TypeScript, JavaScript, React, Next.js, Node.js, Express, Tailwind, PostgreSQL, Prisma, Supabase, Python, TensorFlow, Flutter, Docker, Vercel, Git"></picture></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=51267fa"><img src="profile/cards/stats-light.svg?v=e737339" width="49%" alt="GitHub stats: 3,152 contributions, 0 pull requests, 0 issues, 0 stars, 24 public repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=85de317"><img src="profile/cards/stats-light.svg?v=c4b7ef7" width="49%" alt="GitHub stats: 3,158 contributions, 0 pull requests, 0 issues, 0 stars, 24 public repos"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=0c60867"><img src="profile/cards/languages-light.svg?v=bdd615c" width="49%" alt="Languages by bytes across public repos: TypeScript 53%, HTML 19%, Dart 7%, CSS 7%, JavaScript 7%, Other 7%"></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=4f1c76f"><img src="profile/cards/streak-light.svg?v=a122ad9" width="100%" alt="Contributions in the past year: 2,794 total, current streak 0 days, longest streak 20 days (Jun 15 – Jul 4, 2026)"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=52d5c69"><img src="profile/cards/streak-light.svg?v=4c28b7f" width="100%" alt="Contributions in the past year: 2,800 total, current streak 2 days, longest streak 20 days (Jun 15 – Jul 4, 2026)"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg?v=60167c1"><img src="profile/cards/projects-light.svg?v=2ebd39f" width="100%" alt="Projects: Ytides, Lumora, AUSTEN Intelligence, VeluraHQ"></picture></p>
 
